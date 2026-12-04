@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProspectHub | High-Intent Leads in Trinidad & Tobago</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111111;
+            color: #ffffff;
+        }
+        .hub-orange {
+            background-color: #FF9900;
+            color: #000000;
+        }
+        .text-hub-orange {
+            color: #FF9900;
+        }
+        .border-hub-orange {
+            border-color: #FF9900;
+        }
+        .hover-hub-orange:hover {
+            background-color: #e68a00;
+        }
+        .package-card {
+            border: 2px solid #27272a;
+            transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .package-card:hover {
+            border-color: #FF9900;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 28px -6px rgba(255, 153, 0, 0.16);
+        }
+        .page-view {
+            display: none;
+            animation: fadeIn 0.2s ease-in-out;
+        }
+        .page-view.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#FF9900] selection:text-black min-h-screen flex flex-col">
+
+    <!-- Navigation -->
+    <nav class="border-b border-zinc-800 bg-[#0a0a0a]/95 sticky top-0 z-40 backdrop-blur">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#home" onclick="navigateTo('home', event)" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 rounded-full bg-black border border-zinc-700 flex items-center justify-center relative overflow-hidden">
+                    <span class="font-black text-2xl text-white">P</span>
+                    <svg class="w-5 h-5 text-[#FF9900] absolute bottom-1.5 right-1.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                    </svg>
+                </div>
+                <div class="flex items-center text-2xl font-extrabold tracking-tight">
+                    <span class="text-white">Prospect</span>
+                    <span class="hub-orange px-2 py-0.5 rounded-md ml-1 font-black">Hub</span>
+                </div>
+            </a>
+
+            <!-- Nav Links -->
+            <div class="hidden md:flex items-center space-x-8 text-sm font-semibold text-zinc-300">
+                <a href="#home" onclick="navigateTo('home', event)" class="nav-link hover:text-[#FF9900] transition" data-page="home">Home</a>
+                <a href="#how-it-works" onclick="navigateTo('how-it-works', event)" class="nav-link hover:text-[#FF9900] transition" data-page="how-it-works">How It Works</a>
+                <a href="#pricing" onclick="navigateTo('pricing', event)" class="nav-link hover:text-[#FF9900] transition" data-page="pricing">Pricing (TTD)</a>
+            </div>
+
+            <!-- CTA -->
+            <div>
+                <a href="#get-started" onclick="navigateTo('get-started', event)" class="hub-orange hover-hub-orange font-bold text-sm px-5 py-2.5 rounded-md transition shadow-lg shadow-[#FF9900]/10">
+                    Get Leads Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow">
+
+        <!-- PAGE 1: HOME -->
+        <section id="page-home" class="page-view active pt-14 pb-28 bg-gradient-to-b from-[#0a0a0a] to-[#141414]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-10 items-start">
+                    <!-- Left Column: Bullet Headline, What We Offer & CTAs -->
+                    <div class="lg:col-span-8 text-left">
+                        <ul class="space-y-2 text-2xl sm:text-4xl font-black tracking-tight leading-snug">
+                            <li class="flex items-start">
+                                <span class="text-hub-orange mr-3">&bull;</span>
+                                <span>Stop chasing cold call lists</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-hub-orange mr-3">&bull;</span>
+                                <span>Stop wasting time looking for prospects</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-hub-orange mr-3">&bull;</span>
+                                <span class="text-hub-orange">Start closing high intent prime prospects</span>
+                            </li>
+                        </ul>
+
+                        <div class="mt-8 bg-[#181818] border border-zinc-800 rounded-2xl p-6 max-w-2xl">
+                            <h2 class="text-lg sm:text-xl font-black text-white mb-3">What we offer?</h2>
+                            <ul class="space-y-2 text-sm sm:text-base text-zinc-200 font-medium">
+                                <li class="flex items-start">
+                                    <span class="text-hub-orange mr-2.5 font-bold">&bull;</span>
+                                    <span>We provide the leads.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-hub-orange mr-2.5 font-bold">&bull;</span>
+                                    <span>We save you time, effort and energy.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-hub-orange mr-2.5 font-bold">&bull;</span>
+                                    <span>We give you more time to start calling clients and closing sales.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <p class="mt-5 text-sm sm:text-base font-semibold text-hub-orange">
+                            The leads will never be repeated in any order made.
+                        </p>
+
+                        <div class="mt-8 flex flex-wrap gap-4">
+                            <a href="#pricing" onclick="navigateTo('pricing', event)" class="hub-orange hover-hub-orange font-extrabold text-base px-8 py-4 rounded-md transition">
+                                View Lead Packages
+                            </a>
+                            <a href="#how-it-works" onclick="navigateTo('how-it-works', event)" class="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-white font-bold text-base px-8 py-4 rounded-md transition">
+                                See How It Works
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Built Exclusively For -->
+                    <div class="lg:col-span-4 bg-[#181818] border border-zinc-800 rounded-2xl p-6 text-left">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <span class="w-2 h-2 rounded-full bg-[#FF9900]"></span>
+                            <h2 class="text-xs font-extrabold uppercase tracking-wider text-hub-orange">Built exclusively for</h2>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-zinc-200 font-medium">
+                            <li class="flex items-start"><span class="text-hub-orange mr-2 font-bold">&bull;</span><span>Trinidad and Tobago Insurance Agents (Life and General)</span></li>
+                            <li class="flex items-start"><span class="text-hub-orange mr-2 font-bold">&bull;</span><span>Real Estate Agents</span></li>
+                            <li class="flex items-start"><span class="text-hub-orange mr-2 font-bold">&bull;</span><span>Mortgage Companies and Banks</span></li>
+                            <li class="flex items-start"><span class="text-hub-orange mr-2 font-bold">&bull;</span><span>Car Dealerships</span></li>
+                            <li class="flex items-start"><span class="text-hub-orange mr-2 font-bold">&bull;</span><span>Investment Companies</span></li>
+                            <li class="flex items-start"><span class="text-hub-orange mr-2 font-bold">&bull;</span><span>Recruitment Agencies</span></li>
+                            <li class="flex items-start"><span class="text-hub-orange mr-2 font-bold">&bull;</span><span>Travel Agencies, etc.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Trust Metrics -->
+                <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto pt-10 border-t border-zinc-800/80 text-center">
+                    <div>
+                        <p class="text-3xl font-black text-white">100%</p>
+                        <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">Never Repeated</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-black text-hub-orange">Free</p>
+                        <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">Delivery</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-black text-white">Hardcopy + Excel</p>
+                        <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">WhatsApp Delivery</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-black text-hub-orange">Cash Only</p>
+                        <p class="text-xs text-zinc-400 uppercase tracking-wider mt-1">On Delivery</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: HOW IT WORKS -->
+        <section id="page-how-it-works" class="page-view py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Back Button -->
+                <div class="mb-8">
+                    <button onclick="goBack()" class="inline-flex items-center space-x-2 bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-white font-bold text-sm px-4 py-2.5 rounded-lg transition">
+                        <span>&larr;</span>
+                        <span>Back</span>
+                    </button>
+                </div>
+
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h1 class="text-3xl sm:text-5xl font-black">How Prospect<span class="text-hub-orange">Hub</span> Works</h1>
+                    <p class="mt-4 text-zinc-400">Simple ordering, free delivery to your nearest police station in Trinidad &amp; Tobago, and both hardcopy and digital delivery.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-[#181818] border border-zinc-800 p-8 rounded-xl">
+                        <div class="w-12 h-12 hub-orange font-black text-xl rounded-lg flex items-center justify-center mb-6">1</div>
+                        <h2 class="text-xl font-bold mb-3">Choose Your Lead Package</h2>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            Select an Individual or Business lead bundle in TTD, optionally note your primary lead interest, and share any extra details in comments.
+                        </p>
+                    </div>
+
+                    <div class="bg-[#181818] border border-zinc-800 p-8 rounded-xl">
+                        <div class="w-12 h-12 hub-orange font-black text-xl rounded-lg flex items-center justify-center mb-6">2</div>
+                        <h2 class="text-xl font-bold mb-3">Free Police Station Delivery</h2>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            We provide a free delivery point to your nearest police station in Trinidad &amp; Tobago with cash payment upon delivery for a secure exchange.
+                        </p>
+                    </div>
+
+                    <div class="bg-[#181818] border border-zinc-800 p-8 rounded-xl">
+                        <div class="w-12 h-12 hub-orange font-black text-xl rounded-lg flex items-center justify-center mb-6">3</div>
+                        <h2 class="text-xl font-bold mb-3">Hardcopy + WhatsApp Excel Sheet</h2>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            Your lead package is delivered as a physical hardcopy at handover, and an Excel sheet is sent directly to your WhatsApp. Leads are never repeated in any order made.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <a href="#pricing" onclick="navigateTo('pricing', event)" class="hub-orange hover-hub-orange font-extrabold text-base px-8 py-4 rounded-md transition inline-block">
+                        Continue to Lead Packages &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: PRICING -->
+        <section id="page-pricing" class="page-view py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Back Button -->
+                <div class="mb-8">
+                    <button onclick="goBack()" class="inline-flex items-center space-x-2 bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-white font-bold text-sm px-4 py-2.5 rounded-lg transition">
+                        <span>&larr;</span>
+                        <span>Back</span>
+                    </button>
+                </div>
+
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h1 class="text-3xl sm:text-5xl font-black">Lead Packages (<span class="text-hub-orange">TTD</span>)</h1>
+                    <p class="mt-4 text-zinc-400">Free delivery point to your nearest police station. Every order includes a hardcopy package and an Excel sheet via WhatsApp, and leads are never repeated in any order made.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Package 1: Individual Starter -->
+                    <div class="package-card bg-[#181818] rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-zinc-400">Individual Starter</span>
+                            <h2 class="text-xl font-black mt-2">50 Individual Leads</h2>
+                            <div class="mt-4 flex items-baseline">
+                                <span class="text-3xl font-black text-white">$500.00</span>
+                                <span class="ml-2 text-xs text-zinc-400">TTD</span>
+                            </div>
+                            <ul class="mt-6 space-y-3 text-sm text-zinc-300">
+                                <li class="flex items-start"><span class="text-hub-orange mr-2">✓</span><span>50 Individual Leads</span></li>
+                                <li class="flex items-start"><span class="text-hub-orange mr-2">✓</span><span>Individual names and phone number</span></li>
+                            </ul>
+                        </div>
+                        <a href="#get-started" onclick="selectPlanAndGo('Individual Starter - 50 Individual Leads ($500.00 TTD)', event)" class="mt-8 block text-center bg-zinc-800 hover:bg-zinc-700 text-white font-bold py-3 rounded-lg transition text-sm">
+                            Select Package
+                        </a>
+                    </div>
+
+                    <!-- Package 2: Individual Pro -->
+                    <div class="package-card bg-[#181818] rounded-2xl p-6 flex flex-col justify-between relative">
+                        <div class="absolute -top-3.5 right-4 hub-orange text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full">
+                            Best Value Individual
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-hub-orange">Individual Pro</span>
+                            <h2 class="text-xl font-black mt-2">120 Individual Leads</h2>
+                            <div class="mt-4 flex items-baseline">
+                                <span class="text-3xl font-black text-white">$1000.00</span>
+                                <span class="ml-2 text-xs text-zinc-400">TTD</span>
+                            </div>
+                            <ul class="mt-6 space-y-3 text-sm text-zinc-300">
+                                <li class="flex items-start"><span class="text-hub-orange mr-2">✓</span><span>120 Individual Leads</span></li>
+                                <li class="flex items-start"><span class="text-hub-orange mr-2">✓</span><span>Individual names and phone number</span></li>
+                            </ul>
+                        </div>
+                        <a href="#get-started" onclick="selectPlanAndGo('Individual Pro - 120 Individual Leads ($1000.00 TTD)', event)" class="mt-8 block text-center hub-orange hover-hub-orange font-extrabold py-3 rounded-lg transition text-sm">
+                            Select Package
+                        </a>
+                    </div>
+
+                    <!-- Package 3: Business Core -->
+                    <div class="package-card bg-[#181818] rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-zinc-400">Business Core</span>
+                            <h2 class="text-xl font-black mt-2">50 Business Leads</h2>
+                            <div class="mt-4 flex items-baseline">
+                                <span class="text-3xl font-black text-white">$1000.00</span>
+                                <span class="ml-2 text-xs text-zinc-400">TTD</span>
+                            </div>
+                            <ul class="mt-6 space-y-3 text-sm text-zinc-300">
+                                <li class="flex items-start"><span class="text-hub-orange mr-2">✓</span><span>50 Business Leads</span></li>
+                                <li class="flex items-start"><span class="text-hub-orange mr-2">✓</span><span>Individual Company Name and Contact</span></li>
+                            </ul>
+                        </div>
+                        <a href="#get-started" onclick="selectPlanAndGo('Business Core - 50 Business Leads ($1000.00 TTD)', event)" class="mt-8 block text-center bg-zinc-800 hover:bg-zinc-700 text-white font-bold py-3 rounded-lg transition text-sm">
+                            Select Package
+                        </a>
+                    </div>
+
+                    <!-- Package 4: Business Scale -->
+                    <div class="package-card bg-[#181818] rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-zinc-400">Business Scale</span>
+                            <h2 class="text-xl font-black mt-2">120 Business Leads</h2>
+                            <div class="mt-4 flex items-baseline">
+                                <span class="text-3xl font-black text-white">$2000.00</span>
+                                <span class="ml-2 text-xs text-zinc-400">TTD</span>
+                            </div>
+                            <ul class="mt-6 space-y-3 text-sm text-zinc-300">
+                                <li class="flex items-start"><span class="text-hub-orange mr-2">✓</span><span>120 Business Leads</span></li>
+                                <li class="flex items-start"><span class="text-hub-orange mr-2">✓</span><span>Individual Company Name and Contact</span></li>
+                            </ul>
+                        </div>
+                        <a href="#get-started" onclick="selectPlanAndGo('Business Scale - 120 Business Leads ($2000.00 TTD)', event)" class="mt-8 block text-center bg-zinc-800 hover:bg-zinc-700 text-white font-bold py-3 rounded-lg transition text-sm">
+                            Select Package
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: GET STARTED / ORDER FORM -->
+        <section id="page-get-started" class="page-view py-16 bg-[#0a0a0a]">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Back Button -->
+                <div class="mb-8">
+                    <button onclick="goBack()" class="inline-flex items-center space-x-2 bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-white font-bold text-sm px-4 py-2.5 rounded-lg transition">
+                        <span>&larr;</span>
+                        <span>Back</span>
+                    </button>
+                </div>
+
+                <div class="bg-[#161616] border border-zinc-800 rounded-2xl p-8 sm:p-12">
+                    <div class="text-center mb-8">
+                        <h1 class="text-3xl font-black">Place Your Lead Order</h1>
+                        <p class="text-zinc-400 mt-2 text-sm">Free delivery point to your nearest police station with cash payment upon delivery. Your package is delivered as a hardcopy and an Excel sheet is sent via WhatsApp.</p>
+                    </div>
+
+                    <form id="agentForm" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">Full Name</label>
+                                <input id="fullName" type="text" required placeholder="e.g. Marcus Williams" class="w-full bg-[#0d0d0d] border border-zinc-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#FF9900]">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">WhatsApp Number (868)</label>
+                                <input id="whatsapp" type="tel" required placeholder="e.g. 868-555-0192" class="w-full bg-[#0d0d0d] border border-zinc-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#FF9900]">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">Nearest Police Station (Delivery Point)</label>
+                                <input id="policeStation" type="text" required placeholder="e.g. Couva Police Station" class="w-full bg-[#0d0d0d] border border-zinc-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#FF9900]">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">Primary Lead Interest <span class="text-zinc-500 normal-case font-normal">(Optional)</span></label>
+                                <input id="leadInterest" type="text" placeholder="Optional (e.g. Life, Health, Motor, Business)" class="w-full bg-[#0d0d0d] border border-zinc-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#FF9900]">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">Selected Package</label>
+                            <select id="packageSelect" class="w-full bg-[#0d0d0d] border border-zinc-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#FF9900]">
+                                <option value="Individual Starter - 50 Individual Leads ($500.00 TTD)">Individual Starter - 50 Individual Leads ($500.00 TTD)</option>
+                                <option value="Individual Pro - 120 Individual Leads ($1000.00 TTD)" selected>Individual Pro - 120 Individual Leads ($1000.00 TTD)</option>
+                                <option value="Business Core - 50 Business Leads ($1000.00 TTD)">Business Core - 50 Business Leads ($1000.00 TTD)</option>
+                                <option value="Business Scale - 120 Business Leads ($2000.00 TTD)">Business Scale - 120 Business Leads ($2000.00 TTD)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">Additional Comments <span class="text-zinc-500 normal-case font-normal">(Optional)</span></label>
+                            <textarea id="comments" rows="4" placeholder="Add any extra notes, preferred delivery window, or details here..." class="w-full bg-[#0d0d0d] border border-zinc-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#FF9900]"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full hub-orange hover-hub-orange font-black text-base py-4 rounded-lg transition shadow-lg">
+                            Submit Order (Cash on Delivery)
+                        </button>
+                    </form>
+
+                    <!-- Confirmation Message -->
+                    <div id="formSuccess" class="hidden mt-6 p-4 bg-emerald-950/60 border border-emerald-700 rounded-lg text-center">
+                        <p class="font-bold text-emerald-400">Order Request Received!</p>
+                        <p class="text-sm text-zinc-300 mt-1">We will contact you on WhatsApp or by phone call to confirm your order within a timely manner. Your hardcopy will be delivered in person and your Excel sheet will be sent to your WhatsApp.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Social Links Bar Below All Pages -->
+    <div class="border-t border-zinc-800/80 bg-[#0c0c0c] py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-4">Click social links below.</p>
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@prospecthubtt" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-11 h-11 rounded-full bg-[#181818] border border-zinc-700 hover:border-[#FF9900] text-zinc-200 hover:text-[#FF9900] flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                    </svg>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/prospecthubtt/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-11 h-11 rounded-full bg-[#181818] border border-zinc-700 hover:border-[#FF9900] text-zinc-200 hover:text-[#FF9900] flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/profile.php?id=61597128753782" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-11 h-11 rounded-full bg-[#181818] border border-zinc-700 hover:border-[#FF9900] text-zinc-200 hover:text-[#FF9900] flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
+                    </svg>
+                </a>
+
+                <!-- Gmail -->
+                <a href="mailto:prospecthubtt@gmail.com.com" aria-label="Gmail" class="w-11 h-11 rounded-full bg-[#181818] border border-zinc-700 hover:border-[#FF9900] text-zinc-200 hover:text-[#FF9900] flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+                    </svg>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/prospect-hubtt-17b218454/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-11 h-11 rounded-full bg-[#181818] border border-zinc-700 hover:border-[#FF9900] text-zinc-200 hover:text-[#FF9900] flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-800 py-12 bg-[#080808] text-sm text-zinc-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center space-x-2">
+                <span class="font-bold text-white">Prospect</span>
+                <span class="hub-orange px-1.5 py-0.5 rounded text-xs font-black">Hub</span>
+                <span class="ml-2">&copy; 2026 ProspectHub Trinidad &amp; Tobago. All rights reserved.</span>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#home" onclick="navigateTo('home', event)" class="hover:text-zinc-300">Home</a>
+                <a href="#how-it-works" onclick="navigateTo('how-it-works', event)" class="hover:text-zinc-300">How It Works</a>
+                <a href="#pricing" onclick="navigateTo('pricing', event)" class="hover:text-zinc-300">Pricing</a>
+                <a href="#get-started" onclick="navigateTo('get-started', event)" class="hover:text-zinc-300">Order Now</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Right "How to order?" Button (Shown on All Pages) -->
+    <button onclick="openHowToOrderModal()" class="fixed bottom-5 right-5 z-40 hub-orange hover-hub-orange font-black text-sm px-5 py-3 rounded-full shadow-2xl border border-black/20 transition">
+        How to order?
+    </button>
+
+    <!-- Popup Modal Screen: How to Order -->
+    <div id="howToOrderModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="howToOrderTitle">
+        <div class="bg-[#161616] border border-zinc-700 rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-center justify-between mb-6">
+                <button type="button" onclick="closeHowToOrderModal()" class="inline-flex items-center space-x-2 bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-white font-bold text-sm px-4 py-2 rounded-lg transition">
+                    <span>&larr;</span>
+                    <span>Back</span>
+                </button>
+                <span class="text-xs font-bold uppercase tracking-wider text-hub-orange">Quick Guide</span>
+            </div>
+
+            <h2 id="howToOrderTitle" class="text-2xl font-black text-white mb-5">How to order?</h2>
+
+            <ol class="space-y-4 text-sm text-zinc-200 list-decimal list-inside">
+                <li class="bg-[#1e1e1e] border border-zinc-800 rounded-xl p-3.5">
+                    <span class="font-semibold">Select any package of choice.</span>
+                </li>
+                <li class="bg-[#1e1e1e] border border-zinc-800 rounded-xl p-3.5">
+                    <span class="font-semibold">Place personal information on Order page.</span>
+                </li>
+                <li class="bg-[#1e1e1e] border border-zinc-800 rounded-xl p-3.5">
+                    <span class="font-semibold">Click on Submit Order.</span>
+                </li>
+                <li class="bg-[#1e1e1e] border border-zinc-800 rounded-xl p-3.5">
+                    <span class="font-semibold">After submitting order, you will be contacted via WhatsApp or a phone call to confirm order, within a timely manner</span>
+                </li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- Background Music & Button Click Audio -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="background-music.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="clickSound" preload="auto">
+        <source src="button-click.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const GOOGLE_SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbzqY570WKt3VMwyVoYMcSpRqKvQdrlHv3uZmndDlxakctUWKb_dJfJTAeYJmVnuOZwb/exec";
+
+        const validPages = ['home', 'how-it-works', 'pricing', 'get-started'];
+        let navigationStack = ['home'];
+
+        function showPage(pageId, pushToStack = true) {
+            const target = validPages.includes(pageId) ? pageId : 'home';
+
+            document.querySelectorAll('.page-view').forEach(section => {
+                section.classList.remove('active');
+            });
+
+            const activeSection = document.getElementById('page-' + target);
+            if (activeSection) {
+                activeSection.classList.add('active');
+            }
+
+            document.querySelectorAll('.nav-link').forEach(link => {
+                if (link.dataset.page === target) {
+                    link.classList.add('text-[#FF9900]');
+                } else {
+                    link.classList.remove('text-[#FF9900]');
+                }
+            });
+
+            if (pushToStack && navigationStack[navigationStack.length - 1] !== target) {
+                navigationStack.push(target);
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function navigateTo(pageId, event) {
+            if (event) event.preventDefault();
+            window.location.hash = pageId;
+            showPage(pageId, true);
+        }
+
+        function goBack() {
+            if (navigationStack.length > 1) {
+                navigationStack.pop();
+                const previousPage = navigationStack[navigationStack.length - 1];
+                window.location.hash = previousPage;
+                showPage(previousPage, false);
+            } else {
+                window.location.hash = 'home';
+                showPage('home', false);
+            }
+        }
+
+        function selectPlanAndGo(planName, event) {
+            const select = document.getElementById('packageSelect');
+            if (select) select.value = planName;
+            navigateTo('get-started', event);
+        }
+
+        function openHowToOrderModal() {
+            const modal = document.getElementById('howToOrderModal');
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeHowToOrderModal() {
+            const modal = document.getElementById('howToOrderModal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        document.getElementById('howToOrderModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeHowToOrderModal();
+            }
+        });
+
+        window.addEventListener('hashchange', () => {
+            const hashPage = window.location.hash.replace('#', '') || 'home';
+            showPage(hashPage, true);
+        });
+
+        document.getElementById('agentForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.textContent;
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Submitting Order...";
+
+            const payload = {
+                fullName: document.getElementById('fullName').value.trim(),
+                whatsapp: document.getElementById('whatsapp').value.trim(),
+                policeStation: document.getElementById('policeStation').value.trim(),
+                leadInterest: document.getElementById('leadInterest').value.trim(),
+                selectedPackage: document.getElementById('packageSelect').value,
+                comments: document.getElementById('comments').value.trim()
+            };
+
+            try {
+                await fetch(GOOGLE_SHEET_WEBHOOK_URL, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: { "Content-Type": "text/plain;charset=utf-8" },
+                    body: JSON.stringify(payload)
+                });
+
+                this.classList.add('hidden');
+                document.getElementById('formSuccess').classList.remove('hidden');
+            } catch (error) {
+                alert("There was an issue submitting your order. Please try again or reach out via WhatsApp.");
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalText;
+            }
+        });
+
+        // Background song setup (auto-starts on first user interaction)
+        const bgMusic = document.getElementById('bgMusic');
+        const clickSound = document.getElementById('clickSound');
+        let bgMusicStarted = false;
+
+        if (bgMusic) {
+            bgMusic.volume = 0.25;
+        }
+        if (clickSound) {
+            clickSound.volume = 0.6;
+        }
+
+        function startBackgroundMusic() {
+            if (bgMusicStarted || !bgMusic) return;
+            bgMusic.play().then(() => {
+                bgMusicStarted = true;
+                ['click', 'touchstart', 'keydown'].forEach(evt => {
+                    document.removeEventListener(evt, startBackgroundMusic);
+                });
+            }).catch(() => {
+                // Will retry on next user interaction
+            });
+        }
+
+        ['click', 'touchstart', 'keydown'].forEach(evt => {
+            document.addEventListener(evt, startBackgroundMusic, { passive: true });
+        });
+
+        // Play click sound whenever any button or button-like link is clicked
+        document.addEventListener('click', function(e) {
+            const clickable = e.target.closest('button, a, [role="button"], input[type="submit"], input[type="button"]');
+            if (!clickable || !clickSound) return;
+
+            clickSound.currentTime = 0;
+            clickSound.play().catch((err) => console.log('Click sound error:', err));
+        });
+
+        // Initialize from URL hash on load
+        const initialHash = window.location.hash.replace('#', '') || 'home';
+        navigationStack = [initialHash];
+        showPage(initialHash, false);
+    </script>
+</body>
+</html>
